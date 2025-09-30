@@ -1,0 +1,15 @@
+persistent-terminals.log
+
+taxi-duration\yellow_tripdata_2025-feb.parquet
+taxi-duration\yellow_tripdata_2025-jan.parquet
+
+module3/data/*
+module3/mlflow_data/*
+module3/models/*
+
+
+module2/models/*
+module2/preprocessor/*
+module2/mlflow.db
+module2/persistent-terminals.log
+module2/mlruns/*
